@@ -1,0 +1,86 @@
+[
+  {
+    "tennisvlaanderenId": 1,
+    "naam": "Tom Janssens",
+    "punten": 10,
+    "prof": true,
+    "club": {
+      "naam": "T.P.Tessenderlo",
+      "gemeente": "Tessenderlo-Ham"
+    },
+    "likedTennisvlaanderenIds": [
+      2,
+      3
+    ]
+  },
+  {
+    "tennisvlaanderenId": 2,
+    "naam": "Sofie Peeters",
+    "punten": 10,
+    "prof": false,
+    "club": {
+      "naam": "K.T.C Diest",
+      "gemeente": "Diest"
+    },
+    "likedTennisvlaanderenIds": [
+      1,
+      4
+    ]
+  },
+  {
+    "tennisvlaanderenId": 3,
+    "naam": "Liesbeth Maes",
+    "punten": 5,
+    "prof": true,
+    "club": {
+      "naam": "T.P.Tessenderlo",
+      "gemeente": "Tessenderlo-Ham"
+    },
+    "likedTennisvlaanderenIds": [
+      1,
+      5
+    ]
+  },
+  {
+    "tennisvlaanderenId": 4,
+    "naam": "Bart De Smet",
+    "punten": 5,
+    "prof": false,
+    "club": {
+      "naam": "K.T.C Diest",
+      "gemeente": "Diest"
+    },
+    "likedTennisvlaanderenIds": [
+      2,
+      6
+    ]
+  },
+  {
+    "tennisvlaanderenId": 5,
+    "naam": "Anne Vermeulen",
+    "punten": 5,
+    "prof": true,
+    "club": {
+      "naam": "T.P.Tessenderlo",
+      "gemeente": "Tessenderlo-Ham"
+    },
+    "likedTennisvlaanderenIds": [
+      3,
+      6
+    ]
+  },
+  {
+    "tennisvlaanderenId": 6,
+    "naam": "Kurt Willems",
+    "punten": 3,
+    "prof": false,
+    "club": {
+      "naam": "K.T.C Diest",
+      "gemeente": "Diest"
+    },
+    "likedTennisvlaanderenIds": [
+      4,
+      5
+    ]
+  }
+]
